@@ -40,7 +40,7 @@ scidata demo        # 输出：填充缺失 1 个，截断异常 1 个，样本�
 
 - 文档站：<https://wwweeerrr123.github.io/scidata-pipeline/>
 - 发布记录：<https://github.com/wwweeerrr123/scidata-pipeline/releases>
-- 个人维护的开源项目；未发布到 PyPI，装法以上面的 `pip install -e .` 为准
+- 个人维护的开源项目；未发布到 PyPI —— 可用上面的 `pip install -e .`，或从 [Release](https://github.com/wwweeerrr123/scidata-pipeline/releases/latest) 下载 `scidata_pipeline-1.0.3-py3-none-any.whl` 后 `pip install ./scidata_pipeline-1.0.3-py3-none-any.whl`
 
 ## 引用
 
@@ -50,7 +50,7 @@ scidata demo        # 输出：填充缺失 1 个，截断异常 1 个，样本�
   title   = {SciData-Pipeline: A Lightweight Data Cleaning and Batch
              Metrics Pipeline for Simulation/Experiment Logs},
   year    = {2026},
-  version = {1.0.2},
+  version = {1.0.3},
   license = {MIT},
   url     = {https://github.com/wwweeerrr123/scidata-pipeline}
 }
