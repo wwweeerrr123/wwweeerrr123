@@ -50,7 +50,7 @@ scidata demo        # 输出：填充缺失 1 个，截断异常 1 个，样本�
   title   = {SciData-Pipeline: A Lightweight Data Cleaning and Batch
              Metrics Pipeline for Simulation/Experiment Logs},
   year    = {2026},
-  version = {1.0.1},
+  version = {1.0.2},
   license = {MIT},
   url     = {https://github.com/wwweeerrr123/scidata-pipeline}
 }
