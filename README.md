@@ -1,68 +1,45 @@
-<div align="center">
-
-<h1 align="center">GreenRune · 费清风</h1>
-
-<code>reproducible data pipelines</code> · <code>YAML-declared rules</code> · <code>one command</code> · <code>auditable manifest</code> · <code>DeepSeek Harness native</code>
-
-把仿真与实验日志清洗成「论文里敢写、评审能复现」的指标，<br />
-再把整条流程打包成别人装得上、跑得通、查得到的工具。
-
-[![CI](https://github.com/wwweeerrr123/scidata-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/wwweeerrr123/scidata-pipeline/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/wwweeerrr123/scidata-pipeline/actions/workflows/codeql.yml/badge.svg)](https://github.com/wwweeerrr123/scidata-pipeline/actions/workflows/codeql.yml)
-[![Release](https://img.shields.io/github/v/release/wwweeerrr123/scidata-pipeline?label=release)](https://github.com/wwweeerrr123/scidata-pipeline/releases)
-[![npm](https://img.shields.io/npm/v/dsh-scidata-plugin?label=dsh-scidata-plugin&color=CB3837&logo=npm)](https://www.npmjs.com/package/dsh-scidata-plugin)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/wwweeerrr123/scidata-pipeline/blob/main/LICENSE)
-[![Python 3.9–3.13](https://img.shields.io/badge/python-3.9%20%7C%203.13-blue)](https://github.com/wwweeerrr123/scidata-pipeline)
-[![Docs](https://img.shields.io/badge/docs-mkdocs--material-4B8BBE)](https://wwweeerrr123.github.io/scidata-pipeline/)
-
-</div>
-
-## 🔭 重点
-
-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-coding-loop-dark.gif?v=3" /><img align="right" width="352" alt="Cozy coding loop" src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-coding-loop-light.gif?v=3" /></picture> **可复现的数据管线**：清洗口径固定在 YAML（列、填充策略、异常策略、`iqr_k`），同一份配置复跑逐位一致；每次运行自动写 `manifest`——输入 SHA256、配置快照、git commit、Python/pandas 版本、UTC 时间。
-- **质量门禁进 CI**：`scidata validate` 跑必需列、最小行数、缺失比例、取值范围、唯一性，可直接挡在合并之前；默认截断不删行，`rows_in == rows_out` 能当审计条件用。
-- **生态适配**：把 CLI 包成 DeepSeek Harness 原生工具插件（TypeScript 只做 schema、spawn、取消与超时，清洗逻辑仍在 Python），发布到 npm 并接入社区目录。
-
-<br clear="right" />
-
-## 🧩 精选项目
-
-**[SciData-Pipeline](https://github.com/wwweeerrr123/scidata-pipeline)**<br />
-*Python · pandas · numpy · PyYAML · pytest*<br />
-科研仿真 / 实验日志的清洗与批量指标：一份 YAML in，一条命令产出 cleaned + summary + manifest + report；大文件走 `chunksize` 两遍扫描，分块与单遍结果严格一致。
-
-**[dsh-scidata-plugin](https://www.npmjs.com/package/dsh-scidata-plugin)**<br />
-*TypeScript · Node.js · yaml*<br />
-同一套能力的 DSH 插件：暴露 `scidata_demo` / `scidata_run` / `scidata_validate`，支持临时派生配置覆盖 `chunksize` 与异常策略，取消、超时、进程树清理齐全；`0.2.0` 已发布。
-
-- `pip install -e ".[dev]" && scidata demo` — Python CLI：30 行示例数据端到端出 cleaned / summary / manifest / report
-- `npm i dsh-scidata-plugin` — 或装成 DSH 插件，在 Agent 里直接调这三个工具
-
-文档站 <https://wwweeerrr123.github.io/scidata-pipeline/>　·　发布记录 [releases](https://github.com/wwweeerrr123/scidata-pipeline/releases)（当前 v1.0.3，MIT）
-
-## 🌱 开源
-
-- ✅ **已合并**　[awesome-dsh-plugin#24699](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/24699) — 把插件录入 dsh 社区插件目录
-- 🕓 **review 中**　[awesome-deepseek-harness-plugins#1266](https://github.com/imsai-sh/awesome-deepseek-harness-plugins/pull/1266) — 录入 1024 Store 的 catalog
-- 🕓 **审核中**　**dsh.so 插件索引** — 已提交 0.2.0 条目，等待维护者审核
-
-**协作方式**：自己的仓库也走 PR，最近一次提交 main 上 23 个 check 全部通过才合；外部只提交能复现的修复与目录条目，不刷不存在的数据。发现问题请直接开 Issue / PR，别人也搜得到答案。
-
-## 🛠 技术栈
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,docker,ts,nodejs,pnpm,git,github,githubactions,linux,bash,vscode,markdown&perline=12" alt="Tech stack" />
-  <br />
-  <b>数据</b>　pandas · numpy · PyYAML　｜　<b>质量</b>　pytest · ruff · mypy · CodeQL　｜　<b>文档</b>　mkdocs-material
+    <!-- https://github.com/kyechan99/capsule-render -->
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=header&text=HI%20THERE&fontSize=90&fontAlign=50&fontAlignY=30&desc=I%20am%20GreenRune&descAlign=50&descSize=30&descAlignY=60&animation=twinkling" alt="Hi There" title="Hi There"/>
 </p>
-
-## 🐍 贡献
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/output/github-snake.svg" alt="Contribution snake" />
-  </picture>
+    <!-- https://github.com/DenverCoder1/readme-typing-svg -->
+    <img width="800" src="https://readme-typing-svg.demolab.com?font=Microsoft+YaHei&size=20&pause=1000&center=true&vCenter=true&random=false&width=600&lines=Welcome+to+my+GitHub+profile+page;%e6%ac%a2%e8%bf%8e%e6%9d%a5%e5%88%b0%e6%88%91%e7%9a%84+GitHub+%e4%b8%bb%e9%a1%b5" alt="Hello World" title="Hello World"/>
 </p>
-
-<div align="center">徽章与卡片都是实时链接：CI / CodeQL 反映当次提交的真实状态，release 与 npm 版本指向线上产物，没有写死的数字。</div>
+<p align="center">
+    <!-- https://github.com/anuraghazra/github-readme-stats -->
+    <img width="400" src="https://github-readme-stats.vercel.app/api?username=wwweeerrr123&theme=transparent&show_icons=true&hide_border=true&hide_title=true&include_all_commits=true&number_format=long&hide=contribs" alt="Profile Stats" title="Profile Stats" />
+    <!-- https://github.com/DenverCoder1/github-readme-streak-stats -->
+    <img width="400" src="https://streak-stats.demolab.com?user=wwweeerrr123&theme=transparent&hide_border=true" alt="Streak Stats" title="Streak Stats" />
+</p>
+<p align="center">
+    <!-- https://github.com/vn7n24fzkq/github-profile-summary-cards -->
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wwweeerrr123&theme=github_dark" />
+        <img width="800" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wwweeerrr123&theme=github" alt="Activity Graph" title="Activity Graph" />
+    </picture>
+</p>
+<p align="center">
+    <!-- https://github.com/anuraghazra/github-readme-stats -->
+    <img width="400" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wwweeerrr123&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top Languages" title="Top Languages" />
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=wwweeerrr123&theme=github_dark&utcOffset=8" />
+        <img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=wwweeerrr123&theme=github&utcOffset=8" alt="Productive Time" title="Productive Time" />
+    </picture>
+</p>
+<p align="center">
+    <!-- https://github.com/tandpfun/skill-icons -->
+    <img width="800" src="https://skillicons.dev/icons?i=python,docker,ts,nodejs,git,github,githubactions,linux,bash,vscode,markdown&perline=11" alt="Skill Icons" title="Skill Icons">
+</p>
+<p align="center">
+    <!-- https://github.com/badges/shields -->
+    <a href="https://github.com/wwweeerrr123"><img src="https://img.shields.io/badge/GitHub-wwweeerrr123-blue?logo=github" alt="GitHub" title="GitHub" /></a>
+    <a href="https://www.npmjs.com/package/dsh-scidata-plugin"><img src="https://img.shields.io/badge/npm-dsh--scidata--plugin-CB3837?logo=npm" alt="npm" title="npm" /></a>
+    <a href="https://wwweeerrr123.github.io/scidata-pipeline/"><img src="https://img.shields.io/badge/docs-scidata--pipeline-4B8BBE?logo=materialformkdocs" alt="Docs" title="Docs" /></a>
+    <!-- https://github.com/antonkomarev/github-profile-views-counter -->
+    <a href="https://github.com/wwweeerrr123"><img src="https://komarev.com/ghpvc/?username=wwweeerrr123&label=Profile+Views" alt="Profile Views" title="Profile Views" /></a>
+</p>
+<p align="center">
+    <!-- https://github.com/kyechan99/capsule-render -->
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=footer&text=THE%20END&fontSize=90&fontAlign=50&fontAlignY=70&desc=Keep%20it%20simple%2C%20make%20it%20reproducible&descAlign=50&descSize=30&descAlignY=40&animation=twinkling" alt="The End" title="The End"/>
+</p>
