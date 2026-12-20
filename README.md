@@ -27,14 +27,12 @@
 
 ## 🧩 精选项目
 
-**[SciData-Pipeline](https://github.com/wwweeerrr123/scidata-pipeline)**
-*Python · pandas · numpy · PyYAML · pytest*
-
+**[SciData-Pipeline](https://github.com/wwweeerrr123/scidata-pipeline)**<br />
+*Python · pandas · numpy · PyYAML · pytest*<br />
 科研仿真 / 实验日志的清洗与批量指标：一份 YAML in，一条命令产出 cleaned + summary + manifest + report；大文件走 `chunksize` 两遍扫描，分块与单遍结果严格一致。
 
-**[dsh-scidata-plugin](https://www.npmjs.com/package/dsh-scidata-plugin)**
-*TypeScript · Node.js · yaml*
-
+**[dsh-scidata-plugin](https://www.npmjs.com/package/dsh-scidata-plugin)**<br />
+*TypeScript · Node.js · yaml*<br />
 同一套能力的 DSH 插件：暴露 `scidata_demo` / `scidata_run` / `scidata_validate`，支持临时派生配置覆盖 `chunksize` 与异常策略，取消、超时、进程树清理齐全；`0.2.0` 已发布。
 
 - `pip install -e ".[dev]" && scidata demo` — Python CLI：30 行示例数据端到端出 cleaned / summary / manifest / report
