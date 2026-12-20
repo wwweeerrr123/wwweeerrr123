@@ -1,6 +1,6 @@
 <p align="center">
     <!-- https://github.com/kyechan99/capsule-render -->
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:6F42C1&height=300&section=header&text=HI%20THERE&fontSize=90&fontAlign=50&fontAlignY=30&desc=I%20am%20GreenRune&descAlign=50&descSize=30&descAlignY=60&animation=twinkling" alt="Hi There" title="Hi There"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:6F42C1&height=300&section=header&text=HI%20THERE&fontSize=90&fontColor=FFFFFF&fontAlign=50&fontAlignY=30&desc=I%20am%20GreenRune&descAlign=50&descSize=30&descColor=FFFFFF&descAlignY=60&animation=twinkling" alt="Hi There" title="Hi There"/>
 </p>
 <p align="center">
     <!-- https://github.com/DenverCoder1/readme-typing-svg -->
@@ -41,5 +41,5 @@
 </p>
 <p align="center">
     <!-- https://github.com/kyechan99/capsule-render -->
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:6F42C1&height=300&section=footer&text=THE%20END&fontSize=90&fontAlign=50&fontAlignY=70&desc=Keep%20it%20simple%2C%20make%20it%20reproducible&descAlign=50&descSize=30&descAlignY=40&animation=twinkling" alt="The End" title="The End"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:6F42C1&height=300&section=footer&text=THE%20END&fontSize=90&fontColor=FFFFFF&fontAlign=50&fontAlignY=70&desc=Keep%20it%20simple%2C%20make%20it%20reproducible&descAlign=50&descSize=30&descColor=FFFFFF&descAlignY=40&animation=twinkling" alt="The End" title="The End"/>
 </p>
