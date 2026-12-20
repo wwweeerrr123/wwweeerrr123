@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/hero-galaxy.svg?v=1" width="100%" alt="Rotating galaxy banner" />
+<h1 align="center">GreenRune · 费清风</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=760&lines=Reproducible+data+pipelines+for+simulation+logs;YAML+declared+rules%2C+one+command%2C+auditable+manifest;Packaged+as+a+DeepSeek+Harness+native+tool" alt="Typing SVG" />
-
-**GreenRune · 费清风**
+<code>reproducible data pipelines</code> · <code>YAML-declared rules</code> · <code>one command</code> · <code>auditable manifest</code> · <code>DeepSeek Harness native</code>
 
 把仿真与实验日志清洗成「论文里敢写、评审能复现」的指标，<br />
 再把整条流程打包成别人装得上、跑得通、查得到的工具。
@@ -29,10 +27,14 @@
 
 ## 🧩 精选项目
 
-**[SciData-Pipeline](https://github.com/wwweeerrr123/scidata-pipeline)**<br />Python · pandas · numpy · PyYAML · pytest<br />
+**[SciData-Pipeline](https://github.com/wwweeerrr123/scidata-pipeline)**
+*Python · pandas · numpy · PyYAML · pytest*
+
 科研仿真 / 实验日志的清洗与批量指标：一份 YAML in，一条命令产出 cleaned + summary + manifest + report；大文件走 `chunksize` 两遍扫描，分块与单遍结果严格一致。
 
-**[dsh-scidata-plugin](https://www.npmjs.com/package/dsh-scidata-plugin)**<br />TypeScript · Node.js · yaml<br />
+**[dsh-scidata-plugin](https://www.npmjs.com/package/dsh-scidata-plugin)**
+*TypeScript · Node.js · yaml*
+
 同一套能力的 DSH 插件：暴露 `scidata_demo` / `scidata_run` / `scidata_validate`，支持临时派生配置覆盖 `chunksize` 与异常策略，取消、超时、进程树清理齐全；`0.2.0` 已发布。
 
 - `pip install -e ".[dev]" && scidata demo` — Python CLI：30 行示例数据端到端出 cleaned / summary / manifest / report
@@ -42,9 +44,9 @@
 
 ## 🌱 开源
 
-✅ **已合并**　[awesome-dsh-plugin#24699](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/24699) — 把插件录入 dsh 社区插件目录<br />
-🕓 **review 中**　[awesome-deepseek-harness-plugins#1266](https://github.com/imsai-sh/awesome-deepseek-harness-plugins/pull/1266) — 录入 1024 Store 的 catalog<br />
-🕓 **审核中**　**dsh.so 插件索引** — 已提交 0.2.0 条目，等待维护者审核
+- ✅ **已合并**　[awesome-dsh-plugin#24699](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/24699) — 把插件录入 dsh 社区插件目录
+- 🕓 **review 中**　[awesome-deepseek-harness-plugins#1266](https://github.com/imsai-sh/awesome-deepseek-harness-plugins/pull/1266) — 录入 1024 Store 的 catalog
+- 🕓 **审核中**　**dsh.so 插件索引** — 已提交 0.2.0 条目，等待维护者审核
 
 **协作方式**：自己的仓库也走 PR，最近一次提交 main 上 23 个 check 全部通过才合；外部只提交能复现的修复与目录条目，不刷不存在的数据。发现问题请直接开 Issue / PR，别人也搜得到答案。
 
