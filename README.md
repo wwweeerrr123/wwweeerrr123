@@ -1,10 +1,6 @@
 <p align="center">
-    <!-- https://github.com/kyechan99/capsule-render -->
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:6F42C1&height=300&section=header&text=HI%20THERE&fontSize=90&fontColor=FFFFFF&fontAlign=50&fontAlignY=30&desc=I%20am%20GreenRune&descAlign=50&descSize=30&descColor=FFFFFF&descAlignY=60&animation=twinkling" alt="Hi There" title="Hi There"/>
-</p>
-<p align="center">
-    <!-- https://github.com/DenverCoder1/readme-typing-svg -->
-    <img width="780" src="https://readme-typing-svg.demolab.com?font=Microsoft+YaHei&size=20&pause=900&color=2F81F7&center=true&vCenter=true&random=false&width=760&lines=Hi%2C%20I%20am%20GreenRune%20%C2%B7%20%E6%95%B0%E6%8D%AE%E5%B7%A5%E7%A8%8B%E4%B8%8E%E5%8F%AF%E5%A4%8D%E7%8E%B0%E6%80%A7;SciData-Pipeline%EF%BC%9A%E5%A3%B0%E6%98%8E%E5%8F%A3%E5%BE%84%EF%BC%8C%E4%B8%80%E6%9D%A1%E5%91%BD%E4%BB%A4%E5%87%BA%E6%8C%87%E6%A0%87;dsh-scidata-plugin%20%E5%B7%B2%E5%8F%91%E5%B8%83%20npm%EF%BC%8C%E8%A3%85%E5%A5%BD%E5%8D%B3%E7%94%A8;Python%20%E6%95%B0%E6%8D%AE%E7%AE%A1%E9%81%93%20%C2%B7%20GitHub%20Actions%20%C2%B7%20%E6%96%87%E6%A1%A3%E7%AB%99;%E6%AC%A2%E8%BF%8E%E6%9D%A5%E4%BB%93%E5%BA%93%E6%8F%90%20issue%EF%BC%8C%E4%B8%80%E8%B5%B7%E6%8A%8A%E7%BB%93%E6%9E%9C%E5%A4%8D%E7%8E%B0%E5%87%BA%E6%9D%A5" alt="About me" title="About me"/>
+    <!-- 波浪底来自 kyechan99/capsule-render，文字逐字动画由 build_wave.py 生成 -->
+    <img src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/wave-header.svg" alt="Hi There" title="Hi There"/>
 </p>
 <p align="center">
     <!-- https://github.com/anuraghazra/github-readme-stats -->
@@ -51,10 +47,6 @@
     </picture>
 </p>
 <p align="center">
-    <!-- https://github.com/DenverCoder1/readme-typing-svg -->
-    <img width="780" src="https://readme-typing-svg.demolab.com?font=Microsoft+YaHei&size=20&pause=900&color=A371F7&center=true&vCenter=true&random=false&width=760&lines=%E6%84%9F%E8%B0%A2%E4%BD%A0%E7%9C%8B%E5%88%B0%E8%BF%99%E4%B8%80%E9%A1%B5%E7%9A%84%E5%BA%95%E9%83%A8%EF%BC%8C%E8%BF%99%E9%87%8C%E5%B0%B1%E6%98%AF%20THE%20END;%E6%8A%8A%E5%AE%9E%E9%AA%8C%E5%8F%98%E6%88%90%E5%8F%AF%E5%A4%8D%E7%8E%B0%E7%9A%84%E7%BB%93%E6%9E%9C%EF%BC%8C%E6%98%AF%E6%88%91%E4%B8%80%E7%9B%B4%E5%9C%A8%E5%81%9A%E7%9A%84%E4%BA%8B;Keep%20it%20simple%2C%20make%20it%20reproducible;%E6%9C%89%E6%83%B3%E6%B3%95%E3%80%81%E6%9C%89%20bug%EF%BC%8C%E6%AC%A2%E8%BF%8E%E5%BC%80%20issue%EF%BC%8C%E6%88%91%E5%9F%BA%E6%9C%AC%E9%83%BD%E4%BC%9A%E5%9B%9E" alt="Outro" title="Outro"/>
-</p>
-<p align="center">
     <!-- https://github.com/Platane/snk -->
     <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/output/github-snake-dark.svg" />
@@ -62,6 +54,6 @@
     </picture>
 </p>
 <p align="center">
-    <!-- https://github.com/kyechan99/capsule-render -->
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:6F42C1&height=300&section=footer&text=THE%20END&fontSize=90&fontColor=FFFFFF&fontAlign=50&fontAlignY=70&desc=Keep%20it%20simple%2C%20make%20it%20reproducible&descAlign=50&descSize=30&descColor=FFFFFF&descAlignY=40&animation=twinkling" alt="The End" title="The End"/>
+    <!-- 波浪底来自 kyechan99/capsule-render，文字逐字动画由 build_wave.py 生成 -->
+    <img src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/wave-footer.svg" alt="The End" title="The End"/>
 </p>
