@@ -17,21 +17,24 @@
 
 </div>
 
-## 🔭 重点 / Focus <img align="right" width="352" alt="Cozy coding loop" src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-coding-loop.gif" />
+<hr />
 
-- **可复现的数据管线**：清洗口径固定在 YAML（列、填充策略、异常策略、`iqr_k`），同一份配置复跑逐位一致；每次运行自动写 `manifest`——输入 SHA256、配置快照、git commit、Python/pandas 版本、UTC 时间。
+## 🔭 重点 · Focus
+
+- <img align="right" width="352" alt="Cozy coding loop" src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-coding-loop.gif" />**可复现的数据管线**：清洗口径固定在 YAML（列、填充策略、异常策略、`iqr_k`），同一份配置复跑逐位一致；每次运行自动写 `manifest`——输入 SHA256、配置快照、git commit、Python/pandas 版本、UTC 时间。
 - **质量门禁进 CI**：`scidata validate` 跑必需列、最小行数、缺失比例、取值范围、唯一性，可直接挡在合并之前；默认截断不删行，`rows_in == rows_out` 能当审计条件用。
-- **跨平台工程化**：Python 3.9–3.13 测试矩阵、覆盖率门禁、CodeQL、ruff + mypy 收紧、可发布的 wheel 与 mkdocs 文档站。
 - **生态适配**：把 CLI 包成 DeepSeek Harness 原生工具插件（TypeScript 只做 schema、spawn、取消与超时，清洗逻辑仍在 Python），发布到 npm 并接入社区目录。
 
 <br clear="right" />
 
-## 🧩 Featured Projects
+<hr />
+
+## 🧩 精选项目 · Projects
 
 | 项目 | 一句话 | 技术 |
-| --- | --- | --- |
-| [**SciData-Pipeline**](https://github.com/wwweeerrr123/scidata-pipeline) | 科研仿真 / 实验日志的清洗与批量指标：一份 YAML in，一条命令产出 cleaned + summary + manifest + report；大文件走 `chunksize` 两遍扫描，分块与单遍结果严格一致 | Python · pandas · numpy · PyYAML · pytest |
-| [**dsh-scidata-plugin**](https://www.npmjs.com/package/dsh-scidata-plugin) | 同一套能力的 DSH 插件：暴露 `scidata_demo` / `scidata_run` / `scidata_validate`，支持临时派生配置覆盖 `chunksize` 与异常策略，取消、超时、进程树清理齐全；`0.2.0` 已发布 | TypeScript · Node.js · yaml |
+| :--- | :--- | :--- |
+| [**SciData-Pipeline**](https://github.com/wwweeerrr123/scidata-pipeline) | 科研仿真 / 实验日志的清洗与批量指标：一份 YAML in，一条命令产出 cleaned + summary + manifest + report；大文件走 `chunksize` 两遍扫描，分块与单遍结果严格一致 | <sub>Python · pandas · numpy<br />PyYAML · pytest</sub> |
+| [**dsh-scidata-plugin**](https://www.npmjs.com/package/dsh-scidata-plugin) | 同一套能力的 DSH 插件：暴露 `scidata_demo` / `scidata_run` / `scidata_validate`，支持临时派生配置覆盖 `chunksize` 与异常策略，取消、超时、进程树清理齐全；`0.2.0` 已发布 | <sub>TypeScript · Node.js<br />yaml</sub> |
 
 ```bash
 pip install -e ".[dev]" && scidata demo     # Python CLI：30 行示例数据端到端出 cleaned / summary / manifest / report
@@ -41,28 +44,39 @@ npm i dsh-scidata-plugin                    # 或装成 DSH 插件，在 Agent �
 - 文档站：<https://wwweeerrr123.github.io/scidata-pipeline/>
 - 发布记录：[releases](https://github.com/wwweeerrr123/scidata-pipeline/releases)（当前 v1.0.3，MIT）
 
-## 🌱 Open Source
+<hr />
 
-- **[awesome-dsh-plugin#24699](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/24699)** — 已合并：把插件录入 dsh 社区插件目录
-- **[awesome-deepseek-harness-plugins#1266](https://github.com/imsai-sh/awesome-deepseek-harness-plugins/pull/1266)** — review 中：录入 1024 Store 的 catalog
-- **dsh.so 插件索引** — 已提交 0.2.0 条目，等待维护者审核
-- **协作方式**：自己的仓库也走 PR，最近一次提交 main 上 23 个 check 全部通过才合；外部只提交能复现的修复与目录条目，不刷不存在的数据。发现问题请直接开 Issue / PR，别人也搜得到答案。
+## 🌱 开源 · Open Source
 
-## 🛠 Tech Stack
+| 状态 | 事项 |
+| :---: | :--- |
+| ✅ **已合并** | [awesome-dsh-plugin#24699](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/24699) — 把插件录入 dsh 社区插件目录 |
+| 🕓 **review 中** | [awesome-deepseek-harness-plugins#1266](https://github.com/imsai-sh/awesome-deepseek-harness-plugins/pull/1266) — 录入 1024 Store 的 catalog |
+| 🕓 **审核中** | **dsh.so 插件索引** — 已提交 0.2.0 条目，等待维护者审核 |
+
+> **协作方式**：自己的仓库也走 PR，最近一次提交 main 上 23 个 check 全部通过才合；外部只提交能复现的修复与目录条目，不刷不存在的数据。发现问题请直接开 Issue / PR，别人也搜得到答案。
+
+<hr />
+
+## 🛠 技术栈 · Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,docker,ts,nodejs,pnpm,git,github,githubactions,linux,bash,vscode,markdown&perline=12" alt="Tech stack" />
+  <br />
+  <sub><b>数据</b>　pandas · numpy · PyYAML　｜　<b>质量</b>　pytest · ruff · mypy · CodeQL　｜　<b>文档</b>　mkdocs-material</sub>
 </p>
 
-**数据**：pandas · numpy · PyYAML　**质量**：pytest · ruff · mypy · CodeQL　**文档**：mkdocs-material
+<hr />
 
-## 🐍 Contributions
+## 🐍 贡献 · Contributions
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/output/github-snake.svg" alt="Contribution snake" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/output/github-snake.svg" alt="Contribution snake" />
+  </picture>
+</p>
 
----
+<hr />
 
 <div align="center"><sub>徽章与卡片都是实时链接：CI / CodeQL 反映当次提交的真实状态，release 与 npm 版本指向线上产物，没有写死的数字。</sub></div>
