@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/hero-galaxy.svg?v=1" width="100%" alt="Rotating galaxy banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=560&lines=Reproducible+data+pipelines+for+simulation+logs;YAML+declared+rules%2C+one+command%2C+auditable+manifest;Packaged+as+a+DeepSeek+Harness+native+tool" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=760&lines=Reproducible+data+pipelines+for+simulation+logs;YAML+declared+rules%2C+one+command%2C+auditable+manifest;Packaged+as+a+DeepSeek+Harness+native+tool" alt="Typing SVG" />
 
 **GreenRune · 费清风**
 
