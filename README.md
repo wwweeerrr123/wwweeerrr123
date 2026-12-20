@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-coding-loop.gif" width="100%" alt="Cozy coding loop" />
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=560&lines=Reproducible+data+pipelines+for+simulation+logs;YAML+declared+rules%2C+one+command%2C+auditable+manifest;Packaged+as+a+DeepSeek+Harness+native+tool" alt="Typing SVG" />
 
 **GreenRune · 费清风**
@@ -21,10 +19,14 @@
 
 ## 🔭 Focus
 
+<img align="right" width="368" alt="Cozy coding loop" src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-coding-loop.gif" />
+
 - **可复现的数据管线**：清洗口径固定在 YAML（列、填充策略、异常策略、`iqr_k`），同一份配置复跑逐位一致；每次运行自动写 `manifest`——输入 SHA256、配置快照、git commit、Python/pandas 版本、UTC 时间。
 - **质量门禁进 CI**：`scidata validate` 跑必需列、最小行数、缺失比例、取值范围、唯一性，可直接挡在合并之前；默认截断不删行，`rows_in == rows_out` 能当审计条件用。
 - **跨平台工程化**：Python 3.9–3.13 测试矩阵、覆盖率门禁、CodeQL、ruff + mypy 收紧、可发布的 wheel 与 mkdocs 文档站。
 - **生态适配**：把 CLI 包成 DeepSeek Harness 原生工具插件（TypeScript 只做 schema、spawn、取消与超时，清洗逻辑仍在 Python），发布到 npm 并接入社区目录。
+
+<br clear="right" />
 
 ## 🧩 Featured Projects
 
