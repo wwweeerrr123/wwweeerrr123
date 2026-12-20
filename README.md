@@ -3,6 +3,10 @@
     <img src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/wave-header.svg" alt="Hi There" title="Hi There"/>
 </p>
 <p align="center">
+    <!-- https://github.com/DenverCoder1/readme-typing-svg -->
+    <img width="780" src="https://readme-typing-svg.demolab.com?font=Microsoft+YaHei&size=20&pause=900&color=2F81F7&center=true&vCenter=true&random=false&width=760&lines=%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84%20GitHub%20%E4%B8%BB%E9%A1%B5;Welcome%20to%20my%20GitHub%20profile%20page" alt="Welcome" title="Welcome"/>
+</p>
+<p align="center">
     <!-- https://github.com/anuraghazra/github-readme-stats -->
     <img width="400" src="https://github-readme-stats.vercel.app/api?username=wwweeerrr123&theme=transparent&show_icons=true&hide_border=true&hide_title=true&include_all_commits=true&number_format=long&hide=contribs" alt="Profile Stats" title="Profile Stats" />
     <!-- https://github.com/DenverCoder1/github-readme-streak-stats -->
