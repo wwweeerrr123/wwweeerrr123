@@ -1,66 +1,68 @@
-# 费清风 · Fei Qingfeng
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-coding-loop.gif" width="100%" alt="Cozy coding loop" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=560&lines=Reproducible+data+pipelines+for+simulation+logs;YAML+declared+rules%2C+one+command%2C+auditable+manifest;Packaged+as+a+DeepSeek+Harness+native+tool" alt="Typing SVG" />
+
+**GreenRune · 费清风**
+
+把仿真与实验日志清洗成「论文里敢写、评审能复现」的指标，<br />
+再把整条流程打包成别人装得上、跑得通、查得到的工具。
 
 [![CI](https://github.com/wwweeerrr123/scidata-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/wwweeerrr123/scidata-pipeline/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/wwweeerrr123/scidata-pipeline/actions/workflows/codeql.yml/badge.svg)](https://github.com/wwweeerrr123/scidata-pipeline/actions/workflows/codeql.yml)
-[![Docs](https://github.com/wwweeerrr123/scidata-pipeline/actions/workflows/docs.yml/badge.svg)](https://wwweeerrr123.github.io/scidata-pipeline/)
 [![Release](https://img.shields.io/github/v/release/wwweeerrr123/scidata-pipeline?label=release)](https://github.com/wwweeerrr123/scidata-pipeline/releases)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/wwweeerrr123/scidata-pipeline/blob/main/LICENSE)
+[![npm](https://img.shields.io/npm/v/dsh-scidata-plugin?label=dsh-scidata-plugin&color=CB3837&logo=npm)](https://www.npmjs.com/package/dsh-scidata-plugin)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/wwweeerrr123/scidata-pipeline/blob/main/LICENSE)
+[![Python 3.9–3.13](https://img.shields.io/badge/python-3.9%20%7C%203.13-blue)](https://github.com/wwweeerrr123/scidata-pipeline)
+[![Docs](https://img.shields.io/badge/docs-mkdocs--material-4B8BBE)](https://wwweeerrr123.github.io/scidata-pipeline/)
 
-科研数据处理 / 仿真工程化方向。在做两件事：把仿真与实验日志整理成可复核的数据；把这条流程做成别人能直接复现的工具。
+</div>
 
-> 徽章都是实时链接：CI 与 CodeQL 反映当次提交的真实状态，Release 指向最新版本，没有写死的数字。
+## 🔭 Focus
 
-## 方向
+- **可复现的数据管线**：清洗口径固定在 YAML（列、填充策略、异常策略、`iqr_k`），同一份配置复跑逐位一致；每次运行自动写 `manifest`——输入 SHA256、配置快照、git commit、Python/pandas 版本、UTC 时间。
+- **质量门禁进 CI**：`scidata validate` 跑必需列、最小行数、缺失比例、取值范围、唯一性，可直接挡在合并之前；默认截断不删行，`rows_in == rows_out` 能当审计条件用。
+- **跨平台工程化**：Python 3.9–3.13 测试矩阵、覆盖率门禁、CodeQL、ruff + mypy 收紧、可发布的 wheel 与 mkdocs 文档站。
+- **生态适配**：把 CLI 包成 DeepSeek Harness 原生工具插件（TypeScript 只做 schema、spawn、取消与超时，清洗逻辑仍在 Python），发布到 npm 并接入社区目录。
 
-- 仿真 / 实验日志的清洗、缺失与异常处理、批量指标汇总
-- 数据质量规则与可复现审计（输入指纹、配置快照、运行环境）
-- 跨平台可复现的工程实践：测试矩阵、CI、打包与文档
+## 🧩 Featured Projects
 
-## 主要项目
-
-### [SciData-Pipeline](https://github.com/wwweeerrr123/scidata-pipeline)
-
-面向科研仿真 / 实验日志的轻量清洗与批量评测工具链（Python 3.9–3.13，MIT）。
-
-一句话：**一份 YAML 声明口径，一条命令产出清洗结果、指标汇总与可追溯审计 manifest**，让论文与报告里的数字能被别人复算。
+| 项目 | 一句话 | 技术 |
+| --- | --- | --- |
+| [**SciData-Pipeline**](https://github.com/wwweeerrr123/scidata-pipeline) | 科研仿真 / 实验日志的清洗与批量指标：一份 YAML in，一条命令产出 cleaned + summary + manifest + report；大文件走 `chunksize` 两遍扫描，分块与单遍结果严格一致 | Python · pandas · numpy · PyYAML · pytest |
+| [**dsh-scidata-plugin**](https://www.npmjs.com/package/dsh-scidata-plugin) | 同一套能力的 DSH 插件：暴露 `scidata_demo` / `scidata_run` / `scidata_validate`，支持临时派生配置覆盖 `chunksize` 与异常策略，取消、超时、进程树清理齐全；`0.2.0` 已发布 | TypeScript · Node.js · yaml |
 
 ```bash
-git clone https://github.com/wwweeerrr123/scidata-pipeline.git
-cd scidata-pipeline && pip install -e ".[dev]"
-scidata demo        # 输出：填充缺失 1 个，截断异常 1 个，样本数 30
+pip install -e ".[dev]" && scidata demo     # Python CLI：30 行示例数据端到端出 cleaned / summary / manifest / report
+npm i dsh-scidata-plugin                    # 或装成 DSH 插件，在 Agent 里直接调这三个工具
 ```
-
-| 能力 | 说明 |
-| --- | --- |
-| 填充策略 | median / mean / ffill / bfill / constant，可按列指定 |
-| 异常策略 | iqr / mad / zscore / percentile，支持多策略取交集 |
-| 可追溯 | 每次运行写 `manifest`：输入 SHA256、配置快照、git commit、Python/pandas 版本 |
-| 质量门禁 | `scidata validate` 校验必需列、行数、缺失率、取值范围、唯一性，可直接进 CI |
-| 兼容 | 老入口 `python src/run_batch.py --config ...` 仍然可用 |
 
 - 文档站：<https://wwweeerrr123.github.io/scidata-pipeline/>
-- 发布记录：<https://github.com/wwweeerrr123/scidata-pipeline/releases>
-- 个人维护的开源项目；未发布到 PyPI —— 可用上面的 `pip install -e .`，或从 [Release](https://github.com/wwweeerrr123/scidata-pipeline/releases/latest) 下载 `scidata_pipeline-1.0.3-py3-none-any.whl` 后 `pip install ./scidata_pipeline-1.0.3-py3-none-any.whl`
+- 发布记录：[releases](https://github.com/wwweeerrr123/scidata-pipeline/releases)（当前 v1.0.3，MIT）
 
-## 引用
+## 🌱 Open Source
 
-```bibtex
-@software{fei2026scidata,
-  author  = {Fei, Qingfeng and {费清风}},
-  title   = {SciData-Pipeline: A Lightweight Data Cleaning and Batch
-             Metrics Pipeline for Simulation/Experiment Logs},
-  year    = {2026},
-  version = {1.0.3},
-  license = {MIT},
-  url     = {https://github.com/wwweeerrr123/scidata-pipeline}
-}
-```
+- **[awesome-dsh-plugin#24699](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/24699)** — 已合并：把插件录入 dsh 社区插件目录
+- **[awesome-deepseek-harness-plugins#1266](https://github.com/imsai-sh/awesome-deepseek-harness-plugins/pull/1266)** — review 中：录入 1024 Store 的 catalog
+- **dsh.so 插件索引** — 已提交 0.2.0 条目，等待维护者审核
+- **协作方式**：自己的仓库也走 PR，最近一次提交 main 上 23 个 check 全部通过才合；外部只提交能复现的修复与目录条目，不刷不存在的数据。发现问题请直接开 Issue / PR，别人也搜得到答案。
 
-## 联系
+## 🛠 Tech Stack
 
-- 用法问题、bug、想法：优先在对应仓库开 Issue / Discussion，这样别人也能搜到答案
-- 代码走查与评审建议：欢迎直接提 PR，或在该仓库的 PR 里留言
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,docker,ts,nodejs,pnpm,git,github,githubactions,linux,bash,vscode,markdown&perline=12" alt="Tech stack" />
+</p>
+
+**数据**：pandas · numpy · PyYAML　**质量**：pytest · ruff · mypy · CodeQL　**文档**：mkdocs-material
+
+## 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/output/github-snake.svg" alt="Contribution snake" />
+</picture>
 
 ---
 
-<sub>这里只写当前真实在做的事与可直接验证的状态，不写虚构的统计数据。</sub>
+<div align="center"><sub>徽章与卡片都是实时链接：CI / CodeQL 反映当次提交的真实状态，release 与 npm 版本指向线上产物，没有写死的数字。</sub></div>
