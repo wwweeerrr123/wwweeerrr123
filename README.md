@@ -24,6 +24,13 @@
     </picture>
 </p>
 <p align="center">
+    <!-- https://github.com/Platane/snk -->
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/output/github-snake-dark.svg" />
+        <img width="800" src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/output/github-snake.svg" alt="Contribution Snake" title="Contribution Snake" />
+    </picture>
+</p>
+<p align="center">
     <!-- https://github.com/tandpfun/skill-icons -->
     <img width="800" src="https://skillicons.dev/icons?i=python,docker,ts,nodejs,git,github,githubactions,linux,bash,vscode,markdown&perline=11" alt="Skill Icons" title="Skill Icons">
 </p>
@@ -36,21 +43,10 @@
     <a href="https://github.com/wwweeerrr123"><img src="https://komarev.com/ghpvc/?username=wwweeerrr123&label=Profile+Views" alt="Profile Views" title="Profile Views" /></a>
 </p>
 <p align="center">
-    <!-- https://github.com/DenverCoder1/readme-typing-svg -->
-    <img width="780" src="https://readme-typing-svg.demolab.com?font=Microsoft+YaHei&size=20&pause=900&color=2F81F7&center=true&vCenter=true&random=false&width=760&lines=%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84%20GitHub%20%E4%B8%BB%E9%A1%B5;Welcome%20to%20my%20GitHub%20profile%20page" alt="Welcome" title="Welcome"/>
-</p>
-<p align="center">
-    <!-- 源素材 chibi-girl-cozy-blue-bedroom.mp4 → 30fps 循环、24px 圆角 -->
+    <!-- 源素材 chibi-girl-cozy-blue-bedroom.mp4 → 30fps 循环、30px 圆角、880x496 -->
     <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-coding-loop-dark.gif" />
-        <img width="560" src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-coding-loop-light.gif" alt="Cozy coding loop" title="Cozy coding loop" />
-    </picture>
-</p>
-<p align="center">
-    <!-- https://github.com/Platane/snk -->
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/output/github-snake-dark.svg" />
-        <img width="800" src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/output/github-snake.svg" alt="Contribution Snake" title="Contribution Snake" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-full-dark.webp" />
+        <img width="100%" src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-full-light.webp" alt="Cozy coding loop" title="Cozy coding loop" />
     </picture>
 </p>
 <p align="center">
