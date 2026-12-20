@@ -17,9 +17,7 @@
 
 </div>
 
-## 🔭 Focus
-
-<img align="right" width="368" alt="Cozy coding loop" src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-coding-loop.gif" />
+## 🔭 重点 / Focus <img align="right" width="352" alt="Cozy coding loop" src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-coding-loop.gif" />
 
 - **可复现的数据管线**：清洗口径固定在 YAML（列、填充策略、异常策略、`iqr_k`），同一份配置复跑逐位一致；每次运行自动写 `manifest`——输入 SHA256、配置快照、git commit、Python/pandas 版本、UTC 时间。
 - **质量门禁进 CI**：`scidata validate` 跑必需列、最小行数、缺失比例、取值范围、唯一性，可直接挡在合并之前；默认截断不删行，`rows_in == rows_out` 能当审计条件用。
