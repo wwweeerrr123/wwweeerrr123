@@ -19,7 +19,7 @@
 
 <hr />
 
-## 🔭 重点 · Focus
+## 🔭 重点
 
 - <img align="right" width="352" alt="Cozy coding loop" src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-coding-loop.gif" />**可复现的数据管线**：清洗口径固定在 YAML（列、填充策略、异常策略、`iqr_k`），同一份配置复跑逐位一致；每次运行自动写 `manifest`——输入 SHA256、配置快照、git commit、Python/pandas 版本、UTC 时间。
 - **质量门禁进 CI**：`scidata validate` 跑必需列、最小行数、缺失比例、取值范围、唯一性，可直接挡在合并之前；默认截断不删行，`rows_in == rows_out` 能当审计条件用。
@@ -29,12 +29,12 @@
 
 <hr />
 
-## 🧩 精选项目 · Projects
+## 🧩 精选项目
 
 | 项目 | 一句话 | 技术 |
 | :--- | :--- | :--- |
-| [**SciData-Pipeline**](https://github.com/wwweeerrr123/scidata-pipeline) | 科研仿真 / 实验日志的清洗与批量指标：一份 YAML in，一条命令产出 cleaned + summary + manifest + report；大文件走 `chunksize` 两遍扫描，分块与单遍结果严格一致 | <sub>Python · pandas · numpy<br />PyYAML · pytest</sub> |
-| [**dsh-scidata-plugin**](https://www.npmjs.com/package/dsh-scidata-plugin) | 同一套能力的 DSH 插件：暴露 `scidata_demo` / `scidata_run` / `scidata_validate`，支持临时派生配置覆盖 `chunksize` 与异常策略，取消、超时、进程树清理齐全；`0.2.0` 已发布 | <sub>TypeScript · Node.js<br />yaml</sub> |
+| [**SciData-Pipeline**](https://github.com/wwweeerrr123/scidata-pipeline) | 科研仿真 / 实验日志的清洗与批量指标：一份 YAML in，一条命令产出 cleaned + summary + manifest + report；大文件走 `chunksize` 两遍扫描，分块与单遍结果严格一致 | <sub>Python · pandas · numpy · PyYAML · pytest</sub> |
+| [**dsh-scidata-plugin**](https://www.npmjs.com/package/dsh-scidata-plugin) | 同一套能力的 DSH 插件：暴露 `scidata_demo` / `scidata_run` / `scidata_validate`，支持临时派生配置覆盖 `chunksize` 与异常策略，取消、超时、进程树清理齐全；`0.2.0` 已发布 | <sub>TypeScript · Node.js · yaml</sub> |
 
 ```bash
 pip install -e ".[dev]" && scidata demo     # Python CLI：30 行示例数据端到端出 cleaned / summary / manifest / report
@@ -46,7 +46,7 @@ npm i dsh-scidata-plugin                    # 或装成 DSH 插件，在 Agent �
 
 <hr />
 
-## 🌱 开源 · Open Source
+## 🌱 开源
 
 | 状态 | 事项 |
 | :---: | :--- |
@@ -58,7 +58,7 @@ npm i dsh-scidata-plugin                    # 或装成 DSH 插件，在 Agent �
 
 <hr />
 
-## 🛠 技术栈 · Stack
+## 🛠 技术栈
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,docker,ts,nodejs,pnpm,git,github,githubactions,linux,bash,vscode,markdown&perline=12" alt="Tech stack" />
@@ -68,7 +68,7 @@ npm i dsh-scidata-plugin                    # 或装成 DSH 插件，在 Agent �
 
 <hr />
 
-## 🐍 贡献 · Contributions
+## 🐍 贡献
 
 <p align="center">
   <picture>
