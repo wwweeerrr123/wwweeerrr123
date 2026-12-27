@@ -47,7 +47,7 @@
     <a href="https://github.com/wwweeerrr123"><img src="https://komarev.com/ghpvc/?username=wwweeerrr123&label=Profile+Views" alt="Profile Views" title="Profile Views" /></a>
 </p>
 <p align="center">
-    <!-- 源素材 chibi-girl-cozy-blue-bedroom.mp4 → 30fps 循环、30px 圆角、880x496 -->
+    <!-- 源素材 大肥鱼的日常生活.mp4 → 15fps 循环、30px 圆角、880x496 -->
     <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-full-dark.webp" />
         <img width="100%" src="https://raw.githubusercontent.com/wwweeerrr123/wwweeerrr123/main/assets/cozy-full-light.webp" alt="Cozy coding loop" title="Cozy coding loop" />
